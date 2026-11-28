@@ -81,7 +81,7 @@ function onSubmit(data){
         {mode === "signup" ? (
         <p> 
          Already have an account? {" "}
-          <span className="auth-link" onClick={() => setMode("login")}>Login</span>
+          <button className="auth-link" onClick={() => setMode("login")}>Login</button>
 
         </p>
         ) : (
@@ -90,7 +90,7 @@ function onSubmit(data){
            {mode === "login" ? (
         <p> 
          {" "} Don't have an account? {" "}
-          <span className="auth-link" onClick={() => setMode("signup")}>Sign Up</span>
+          <button className="auth-link" onClick={() => setMode("signup")}>Sign Up</button>
 
         </p>
         ) : (

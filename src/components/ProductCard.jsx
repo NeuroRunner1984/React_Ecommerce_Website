@@ -1,6 +1,8 @@
   import {Link} from "react-router-dom";
+import { useCart } from "../context/CartContext";
 
   export default function ProductCard({ product }) {
+    const {} = useCart()
 	return (
 <div  className="product-card" >
 
